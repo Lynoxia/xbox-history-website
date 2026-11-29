@@ -2,7 +2,7 @@ Xbox History Website
 
 Mon premier site web réalisé en 2022 lorsque j'apprenais les bases du HTML et du CSS.
 
-À propos
+À propos :
 Ce projet présente l'évolution des consoles Xbox à travers différentes générations.
 
 Cette version correspond au projet d'origine.
@@ -17,7 +17,21 @@ Aucune refonte importante n'a été réalisée afin de conserver le projet tel q
 
 ✅ Version originale (V1)
 
-🔄 Une version modernisée (V2) est actuellement en développement.
+🔄 V2 en développement
+
+Progression actuelle :
+
+- Structure HTML moderne
+- Header
+- Navigation
+- Premier menu Flexbox
+
+À venir :
+
+- Mise en page du header
+- Sections des consoles
+- Responsive mobile
+- Refonte graphique
 
 Objectifs de la V2 :
 
