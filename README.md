@@ -21,10 +21,12 @@ Aucune refonte importante n'a été réalisée afin de conserver le projet tel q
 
 Progression actuelle :
 
-- Structure HTML moderne
-- Header
-- Navigation
-- Premier menu Flexbox
+- ✅ Structure HTML moderne
+- ✅ Header
+- ✅ Navigation
+- ✅ Premier menu Flexbox
+- ✅ Frise chronologique sur la page d'accueil
+- 🔄 Création des pages dédiées aux différentes générations
 
 À venir :
 
